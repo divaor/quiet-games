@@ -1,0 +1,16 @@
+{
+  "name": "Quiet Games",
+  "short_name": "Quiet Games",
+  "description": "Sudoku, Dogs, Detective and Picross. No ads, no accounts, nothing locked.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#15161b",
+  "theme_color": "#15161b",
+  "icons": [
+    { "src": "icon.svg", "type": "image/svg+xml", "sizes": "any" },
+    { "src": "icon-192.png", "type": "image/png", "sizes": "192x192", "purpose": "any" },
+    { "src": "icon-512.png", "type": "image/png", "sizes": "512x512", "purpose": "any" },
+    { "src": "icon-512.png", "type": "image/png", "sizes": "512x512", "purpose": "maskable" }
+  ]
+}
