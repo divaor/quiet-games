@@ -1,6 +1,6 @@
 # Quiet Games
 
-Sudoku, Dogs, Detective and Picross. No ads, no accounts, nothing locked. Play at https://divaor.github.io/quiet-games/
+Sudoku, Dogs, Detective, Picross, Crossword and Associations. No ads, no accounts, nothing locked. Play at https://divaor.github.io/quiet-games/
 
 This repository holds the built game, not its source.
 
